@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+streamlit
+google-generativeai
+requests
+pydantic
+mysql-connector-python
+pandas
+python-dotenv
